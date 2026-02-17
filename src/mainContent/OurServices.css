@@ -1,0 +1,117 @@
+.OurServicesSection {
+  display: block;
+  justify-content: center;
+  gap: 20px;
+  padding: 10px;
+  width: 99%;
+  align-items: center;
+  margin: auto;
+  flex-direction: row;
+  background-color: #1d1d1d;
+}
+
+.services-content{
+    /* text-align: center; */
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: white;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    height: max-content;
+    width: 75%;
+    /* align-items: center; */
+    /* justify-content: center; */
+    /* justify-items: center; */
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.services-heading{
+    font-size: 1.2rem;
+    color: #c19dff;
+    margin-bottom: 20px;
+    text-align: start;
+}
+
+.services-text{
+    font-size: 2.2rem;
+    color: #ccc;
+    /* margin-bottom: 40px; */
+    text-align: start;
+    width: 75%;
+}
+
+.services-list{
+    display: flex;
+    justify-content: space-around;
+}
+
+.service-card{
+    background-color: #4a4949;
+    padding: 20px;
+    border-radius: 15px;
+    /* width: 30%; */
+    /* width: 18rem; */
+    height: fit-content;
+}
+
+.service-card-body{
+    margin-top: 30px;
+    width: 98%;
+}
+
+.service-card-img{
+    width: 100%;
+    height: 90px;
+    border-radius: 15px;
+    margin-left: -15%;
+}
+
+
+
+.service-card-category{
+    font-size: 1rem;
+    font-weight: 800;
+    margin-top: 10px;
+    color: #c19dff;
+    padding: 8px;
+    border: 1px solid #c19dff;
+    width: fit-content;
+    border-radius: 10px;
+}
+
+.service-card-title{
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-top: 15px;
+    color: white;
+}
+
+.service-card-text{
+    font-size: 1rem;
+    color: #ccc;
+    margin-top: 10px;
+    line-height: 1.6;
+    font-weight: 400;
+}
+
+@media (max-width : 800px) {
+.services-content{
+    font-size: 2rem;
+    width: 90%;}
+
+.services-list{
+    flex-direction: column;
+    gap: 30px;
+    align-items: center;}
+
+.services-heading{
+    font-size: 1rem;
+    text-align: left;}
+
+.services-text{
+    font-size: 1.5rem;
+    text-align: left;
+    width: 100%;}
+}
